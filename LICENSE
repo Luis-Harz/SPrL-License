@@ -1,5 +1,6 @@
-THE BOS PUBLIC LICENSE (Better Open Source)
-Version 1.3 Based on the MIT License with custom attribution terms
+# SOURCE PRESERVATION LICENSE (SPrL)
+Version 1.3 — Based on the MIT License with additional source preservation terms.
+
 Copyright (c) 2026 [Your Name or Organization]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -13,21 +14,44 @@ The above copyright notice, this permission notice, and the additional terms
 below shall be included in all copies, forks, or substantial portions of the Software.
 
 ADDITIONAL TERMS:
-(Note: The additional terms below apply strictly to public Source Code distribution and repositories, not to compiled binaries or object code.)
 
-1. Upstream Identification: If the Software includes an UPSTREAM.txt file at 
-   its root containing a URL or reference to the upstream repository, this file 
-   must be preserved without removal or alteration in all public distributions 
-   of the source code. The downstream modifier is not legally responsible for 
-   the ongoing availability, validity, or uptime of the URL specified within 
-   the file, only for the preservation of the text file itself. Downstream 
-   modifiers are permitted to append their own repository location to this file.
+The additional terms below apply strictly to public source code distributions
+and repositories, not to compiled binaries or object code.
 
-2. Preservation of Credits: If the Software contains a CREDITS.txt file, 
-   existing names and credits within this file must be preserved without removal 
-   or alteration in all forks, modifications, or republished versions of the 
-   Software. You are permitted to add new credits or names (for yourself or 
-   other contributors) to the file.
+1. UPSTREAM IDENTIFICATION
+
+If the Software includes an UPSTREAM.txt file at its root containing a URL
+or reference to the upstream repository, this file must be preserved without
+removal or alteration in all public distributions of the source code.
+
+The downstream modifier is not legally responsible for the ongoing
+availability, validity, or uptime of the URL or reference specified within
+the file, only for the preservation of its existing contents.
+
+Downstream modifiers are permitted to append their own repository locations
+to this file without altering or removing existing contents.
+
+2. PRESERVATION OF CREDITS
+
+If the Software contains a CREDITS.txt file, existing names and credits
+within this file must be preserved without removal or alteration in all
+forks, modifications, or republished versions of the Software.
+
+Downstream modifiers are permitted to add new credits or names, including
+their own and those of other contributors.
+
+SCOPE AND EXCEPTIONS:
+
+The additional terms above apply exclusively to public source code
+distributions and repositories.
+
+Private, internal, and offline modifications are not subject to these
+additional terms.
+
+Compiled binaries and object code are not subject to these additional terms.
+
+The preservation requirements only apply if the respective files already
+exist in the Software.
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
