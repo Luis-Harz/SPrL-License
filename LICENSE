@@ -19,12 +19,12 @@ If the Software includes an UPSTREAM.txt file at its root containing a URL or re
 preserved without removal or alteration in all public distributions of the source code.
 The downstream modifier is not legally responsible for the ongoing availability, validity, or uptime of the URL or reference specified within the
 file, only for the preservation of its existing contents.
-Downstream modifiers are permitted to append their own repository locations to this file without altering or removing existing contents.
+Downstream modifiers are permitted to append their own repository locations chronologically to the end of this file without altering or removing existing contents.
 
 2. PRESERVATION OF CREDITS
 If the Software contains a CREDITS.txt file, existing names and credits within this file must be preserved without removal
 or alteration in all public forks, modifications, or republished versions of the Software.
-Downstream modifiers are permitted to add new credits or names, including their own and those of other contributors, without altering or
+Downstream modifiers are permitted to append new credits or names chronologically to the end of this file, including their own and those of other contributors, without altering or
 removing existing contents.
 
 3. OFFLINE AND INTERNAL USAGE
